@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+dataset/basket_matrix.csv
+outputs/recommendation_basket.csv

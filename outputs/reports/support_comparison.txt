@@ -1,0 +1,21 @@
+FP-Growth Support Threshold Comparison
+
+Dataset: Online Retail (United Kingdom)
+Total transactions: 18,020
+
+Support = 0.01
+Frequent itemsets: 2,154
+Execution time: 5.61 seconds
+
+Support = 0.05
+Frequent itemsets: 34
+Execution time: 1.69 seconds
+
+Conclusion:
+A lower minimum support threshold identifies more
+frequent product combinations, including less common
+purchasing patterns.
+
+A support threshold of 0.01 is selected for the
+main association-rule analysis to retain more
+potentially useful product relationships.
